@@ -100,9 +100,11 @@ Needs [BepInExPack Valheim](https://thunderstore.io/c/valheim/p/denikson/BepInEx
 
 Tested on Valheim 1.0.20 with BepInExPack 5.4.2351, Jötunn 2.30.2, Seasons 1.10.5 and Seasonality 3.8.4, single player and with two players; with Draft Animals 1.1.3, Beasts of Burden 1.0.8 and OdinHorse 1.9.3 in single player.
 
-## Bugs
+## Bugs and ideas
 
-Sled acting up? Tell me on the [GitHub issues page](https://github.com/rgeraskin/valheim-winter-sled/issues): what happened, what it was on (snow, ice, a slope…), the mod's version and the other mods you play with. Ideas are welcome there too. The sled can't report bugs itself: on frozen ground it only scrapes and complains, and on bare ground it's too busy being a plough.
+Sled acting up? Tell me on the [GitHub issues page](https://github.com/rgeraskin/valheim-winter-sled/issues) or in the chat for my mods, on [Discord](https://discord.gg/hxpuTQF2Bb) or [Telegram](https://t.me/+NwReoOS9x7hhYjgy): what happened, what it was on (snow, ice, a slope…), the mod's version and the other mods you play with. Ideas are welcome there too.
+
+The sled can't report bugs itself: on frozen ground it only scrapes and complains, and on bare ground it's too busy being a plough.
 
 ## Development
 

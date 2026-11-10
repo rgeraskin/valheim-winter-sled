@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.5
+
+- Description update only; the mod itself is unchanged. Bugs and ideas can now also go to the chat for my mods, on [Discord](https://discord.gg/hxpuTQF2Bb) or [Telegram](https://t.me/+NwReoOS9x7hhYjgy); the GitHub issues page stays.
+
 ## 0.2.4
 
 - Multiplayer: a player sitting on a sled (or in a cart) now shows seated to everyone else too. Before, only the rider saw themselves sitting; the player pulling them and anyone nearby saw them standing in the sled. The game sends other players only some of a character's animation flags, and the sitting pose wasn't among them. Only the players who watch need this version: a rider with an older one shows seated to them too.
